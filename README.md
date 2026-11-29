@@ -19,6 +19,12 @@ real integer SIMD on five of the six 64-bit Go targets (see
 [go-asmgen](https://github.com/go-asmgen/asmgen) — on a plain `go build`. It is
 the integer counterpart to [go-simd/floats](https://github.com/go-simd/floats).
 
+Install (tagged releases follow semantic versioning, v0.x while the API settles):
+
+```
+go get github.com/go-simd/int8dot@latest
+```
+
 ```go
 import "github.com/go-simd/int8dot"
 
